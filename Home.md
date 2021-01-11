@@ -1,0 +1,40 @@
+# Brainstorming
+
+## Possible Titles
+1. Crawling Chaos
+1. Mazes and Madness
+1. Labyrinthine something something 
+1. Cyclopean Sphinx
+1. Cyclopean Skein
+1. Skeinphyr
+1. Advuzzle
+1. Phantasy Crawling Tactics
+1. A Mazeing
+1. Cryptogrammetry
+1. Insanigrammetry
+## Platforms
+1. Desktop
+1. Mobile
+1. Web
+## Engine
+* Unreal 4
+    * 3D game, I guess?  I’ve read that UE4 is best at 3D stuff and it does give us a dimension to play with for physics puzzles.
+## Gameplay Genres
+* RPG
+    * Phantasy Star 1 style lite dungeon crawler 
+    * Dungeons are first person crawls
+    * Maybe automap, but no indicator of unexplored territory?  I kind of like how Shining in the Darkness’s generated map (accessible only through spells and Wisdom Fruit for some reason) didn’t show the obvious ‘you haven’t been here yet’ indicators that are ubiquitous in this genre and metroidvanias and can lead to exploration being more automap completion than actually learning the geometry of a place yourself.  We don’t super want to make people break out a pen and paper or have an in-game manual mapping mechanic, but I also don’t want to just do all the mapping for the player.  Maybe an in-universe borked automap with the ability to place pinned player notes anywhere on it?
+    * There is an overhead overworld 
+    * There are towns and NPCs to explore; jRPG stuffs
+    * Koudelka/Lunar/Ultima 2/Rhapsody style lite positional tactics style combat in minor battles (not necessarily random, but staple battles like the visible enemies in Lunar), with (simplified) Final Fantasy Tactics sophistication.
+Point being, the fights have tactical elements but don’t necessarily last for hours and hours or basically form 99.9% of gameplay.
+* Roguelite
+    * Procedurally generated dungeons and loot EVERYWHERE
+* Adventure
+    * Point and click adventure game, like Scriptwelder stuff
+    * Maybe physics based puzzles?  2D would make a lot of things easier, but would tie hands on this score, a bit.  Maybe.
+## Story Genres
+* Cutethulhu cosmic horror
+* Mystery
+* High fantasy with Sanderson-y magic system
+
