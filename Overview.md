@@ -12,6 +12,7 @@
 1. A Mazeing
 1. Cryptogrammetry
 1. Insanigrammetry
+1. Ryddelmyst
 ## Platforms
 1. Desktop
 1. Mobile
