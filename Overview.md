@@ -24,6 +24,7 @@
 * RPG
     * Phantasy Star 1 style lite dungeon crawler, with charm inspired by Shining in the Darkness/Shining the Holy Ark 
     * Dungeons are first person crawls
+    * Visible enemies who come at you in real time in the dungeon, similar to Grimrock but with a Lunar/Persona actiony evasion mechanic; not sure how well that'll work in first person, but maybe?
     * Maybe automap, but no indicator of unexplored territory?  I kind of like how Shining in the Darkness’s generated map (accessible only through spells and Wisdom Fruit for some reason) didn’t show the obvious ‘you haven’t been here yet’ indicators that are ubiquitous in this genre and metroidvanias and can lead to exploration being more automap completion than actually learning the geometry of a place yourself.  We don’t super want to make people break out a pen and paper or have an in-game manual mapping mechanic, but I also don’t want to just do all the mapping for the player.  Maybe an in-universe borked automap with the ability to place pinned player notes anywhere on it?
     * There is an overhead overworld 
     * There are towns and NPCs to explore; jRPG stuffs
