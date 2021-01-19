@@ -27,7 +27,7 @@
             * Maybe automap, but no indicator of unexplored territory?  I kind of like how Shining in the Darkness’s generated map (accessible only through spells and Wisdom Fruit for some reason) didn’t show the obvious ‘you haven’t been here yet’ indicators that are ubiquitous in this genre and metroidvanias and can lead to exploration being more automap completion than actually learning the geometry of a place yourself.  We don’t super want to make people break out a pen and paper or have an in-game manual mapping mechanic, but I also don’t want to just do all the mapping for the player.  Maybe an in-universe borked automap with the ability to place pinned player notes anywhere on it?
         * There is an overhead overworld
         * There are towns and NPCs to explore; jRPG stuffs
-        * Visible enemies who come at you in real time in the dungeon, similar to Grimrock but with a Lunar/Persona actiony evasion mechanic; not sure how well that'll work in first person, but maybe? 
+        * Visible enemies who come at you in real time in the dungeon and world map, similar to Grimrock but with a Lunar/Persona actiony evasion mechanic; not sure how well that'll work in first person, but maybe? 
     * Koudelka/Lunar/Ultima 2/Rhapsody style lite positional tactics style combat in minor battles (not necessarily random, but staple battles like the visible enemies in Lunar), with (simplified) Final Fantasy Tactics sophistication.
 Point being, the fights have tactical elements but don’t necessarily last for hours and hours or basically form 99.9% of gameplay.
 * Roguelite
