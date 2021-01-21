@@ -4,7 +4,7 @@
     * Five habitable worlds, in contact with one another via radio but without the capability of space flight.
         1. Ragnara Vol: Volcanic/desert planet with lots of hunting creatures adept at lying in wait for prey and civilizations who've learned to avoid or make use of them.  Pls try not to directly copy Dune, Tatooine, and/or Phantasy Star's Motavia, but definitely things will be inspired by them.  Sandworms for lyyyfe!
         1. Ichxilis: Ice/water planet that is the most distant habitable world from the system's star, such that the surface is inhospitably cold; as a result, civilization developed under the waves and in sparse caverns where geothermal heating was available.  There may or may not be a Cthulhu down there somewhere...
-        1. Meigantu: Jungle planet with lots of megafauna!  
+        1. Meigantu: Jungle planet with lots of megafauna!  Jurassic Park meets Endor meets Hawaii meets the Amazon Rainforest, sort of thing -- lush greenery everywhere, some of it harsh jungle but some of it more cozily woodsy.  
         1. Hyros: Gas giant 'sky planet' with civilizations on floating islands supported by gargantuan floating jellyfish creatures.
         1. Vorix: Crystal planet with electricity arcing all over the place.  Silicon or some other kinda rock-based life forms would be neat.  Discworld trolls!
     * People travel between worlds, but only by way of space distortion gates that no one quite understands; there are only a few on each planet and no one knows how to make more.
@@ -14,5 +14,10 @@
     * Electronic and radio communication exist, but are bleeding edge and relatively rare/a big deal.  Like, a town might have the equivalent of a telegraph but individuals wouldn't.  There might be a radio broadcast tower in big cities, but even wealthy individuals would only have receivers on the long range end of things; two-way radio comm would be limited to short range walkie-talkie situations.  No cell networks, in other words.
         * One take home point of this is that interplanetary communication via radio is theoretically possible in this context, but very hard to do.  This helps keep information exchange flowing and tech levels at near equivalency across the system, but doesn't allow for anything super duper like transporting the data that makes up oneself over the 'air' (light) between worlds (no transporters).  Lack of complex microelectronics and computers would make transporters pretty tough to work out, too. 
 ## Local
+* Ideally the player would be given the choice of their starting planet and would play out an origin story unique to each one, similar to Dragon Age Origins.  For demo purposes, however, let's start with one planet and origin story.  I'm thinking Meigantu makes sense since it's pretty Palma-y and the lush green world is always a good place to start off.  Plus dinosaurs!
+* Character choice could be blank-slate situation like Dragon Age or Mass Effect, but that necessitates a LOT of player agency in shaping who their character becomes.  Said agency takes a lot of design effort to support, tho... for a relatively very smol project like this I think we might do better with a Treasure of the Rudras (or almost any other jRPG without a static MC) approach where you get a prefab character associated with each origin scenario and that character has some storied background already, but there's room for more.
+1. Meigantu Origin:
+    * (MC) Molly Riddea: an enthusiastic young scholar of Biotech who specializes in cybernetic dinosaurs, mostly for veterinary purposes.  Mostly. 
 # Conflict
 # Characters
+# Magic System
