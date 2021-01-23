@@ -17,7 +17,11 @@
 * Ideally the player would be given the choice of their starting planet and would play out an origin story unique to each one, similar to Dragon Age Origins.  For demo purposes, however, let's start with one planet and origin story.  I'm thinking Meigantu makes sense since it's pretty Palma-y and the lush green world is always a good place to start off.  Plus dinosaurs!
 * Character choice could be blank-slate situation like Dragon Age or Mass Effect, but that necessitates a LOT of player agency in shaping who their character becomes.  Said agency takes a lot of design effort to support, tho... for a relatively very smol project like this I think we might do better with a Treasure of the Rudras (or almost any other jRPG without a static MC) approach where you get a prefab character associated with each origin scenario and that character has some storied background already, but there's room for more.
 1. Meigantu Origin:
-    * (MC) Molly Riddea: an enthusiastic young scholar of Biotech who specializes in cybernetic dinosaurs, mostly for veterinary purposes.  Mostly. 
-# Conflict
-# Characters
+    * (MC) Molly Riddea: an enthusiastic young scholar of Biotech who specializes in cybernetic dinosaurs, mostly for veterinary purposes.  Mostly.  She also dabbles in genetic engineering -- she's really into anything that empowers and uplifts life, with perhaps too literal values for empower and uplift.
+    * Conflict
+        * Molly's mentor Dr. Lia Fitzwink has gone missing while exploring a newly unearthed Data Mine.  
+        * A mystery woman calling herself the Dinosorceress has begun wreaking havoc on the nearby settlements, installing laser cannons and the like on tyrannosaurus rexs (as one does) and setting them on the villagers.  
+# Root Conflict
+## Who were the peoples that left behind the howling machines?
+# Key Characters
 # Magic System
