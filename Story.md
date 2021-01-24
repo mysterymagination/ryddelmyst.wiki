@@ -25,3 +25,5 @@
 ## Who were the peoples that left behind the howling machines?
 # Key Characters
 # Magic System
+# Ancient Tech
+* While the Ryddlemyst folk don't have microelectronics yet, some of the howling machines do incorporate same; this is how cybernetics and similar computerized business exists.  The Ryddelmyst guys have learned to use and power it, but don't fully understand it and can't replicate it. 
