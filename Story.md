@@ -23,7 +23,8 @@
         * A mystery woman calling herself the Dinosorceress has begun wreaking havoc on the nearby settlements, installing laser cannons and the like on tyrannosaurus rexs (as one does) and setting them on the villagers.  
 # Root Conflict
 ## Who were the peoples that left behind the howling machines?
+* I'm thinking this would be a good place to bring in cosmic horror stuffs -- like some sort of eldritch entities sort of bent reality into funny shapes here and there, which allowed for the development of *insert magic system name here* and transitively the development of the howling machines.
 # Key Characters
 # Magic System
 # Ancient Tech
-* While the Ryddlemyst folk don't have microelectronics yet, some of the howling machines do incorporate same; this is how cybernetics and similar computerized business exists.  The Ryddelmyst guys have learned to use and power it, but don't fully understand it and can't replicate it. 
+* Instead of microelectronics, the howling machines incorporate some semblance of magitek with an outré flavor.  The Ryddelmyst guys have learned to use and power it, but don't fully understand it and can't replicate it. 
