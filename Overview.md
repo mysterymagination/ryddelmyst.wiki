@@ -13,6 +13,19 @@
 1. Cryptogrammetry
 1. Insanigrammetry
 1. Ryddelmyst
+## Possible magic names
+1. Phantasm something 
+1. enigma something 
+1. riddle something
+1. myst something
+1. just ryddelmyst again... it is a good name for magic too, but it's already the name of the star system.  Is that necessarily a problem?  Maybe the star system coulda been named or renamed for this strange resource/physical property called Ryddelmyst that makes the Outsiders' magic more potent (or something, and explains why they came and stayed after the Summoning)   
+1. wraith something
+1. dream something 
+1. morph something
+1. wraithmyst
+1. skeinfire
+1. dreamfire
+1. somehow linking dream with suffix -graph or -gram for writing dreams into reality
 ## Platforms
 1. Desktop
 1. Mobile
