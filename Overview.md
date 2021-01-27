@@ -26,6 +26,8 @@
 1. skeinfire
 1. dreamfire
 1. somehow linking dream with suffix -graph or -gram for writing dreams into reality
+1. Howling
+1. Mystichanics
 ## Platforms
 1. Desktop
 1. Mobile
