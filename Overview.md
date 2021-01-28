@@ -28,6 +28,7 @@
 1. somehow linking dream with suffix -graph or -gram for writing dreams into reality
 1. Howling
 1. Mystichanics
+
 ->k, think I'm gonna go with Mystichanics which is made possible by infinitely multifaceted subatomic particles called Ryddelmyst that permeate the star system and gave it its name.  Ryddelmyst's key special property is that it exists in all possible universes at once, providing a bridge to any given quantum state; this allows for reality to be unusually malleable as the usual rules of cause and effect no longer necessarily dictate local reality.  Mystichanics is the science of reorienting these particles such that the desired aspect of reality (e.g. a given thing being on fire as opposed to not being on fire) is reflected by the facets of the associated particles that are aligned with one's own universe. 
 ## Platforms
 1. Desktop
