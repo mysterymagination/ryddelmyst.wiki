@@ -30,6 +30,8 @@
 1. Mystichanics
 
 ->k, think I'm gonna go with Mystichanics which is made possible by infinitely multifaceted subatomic particles called Ryddelmyst that permeate the star system and gave it its name.  Ryddelmyst's key special property is that it exists in all possible universes at once, providing a bridge to any given quantum state; this allows for reality to be unusually malleable as the usual rules of cause and effect no longer necessarily dictate local reality.  Mystichanics is the science of reorienting these particles such that the desired aspect of reality (e.g. a given thing being on fire as opposed to not being on fire) is reflected by the facets of the associated particles that are aligned with one's own universe. 
+
+Then again, maybe I'm getting too IRL science-y -- this is a cool notion, but it's a little too arbitrary on its face if any given reality can be shoved into being any old time.  You could place limiting factors, like it's harder to make extremely unlikely things occur, but it's still kinda OP.  Anyway, I want something really unique and Sanderson-y so maybe it would best to just put down a platform of like 'ok in this universe X crazy magic thing is true e.g. ingesting metals lets you defy gravity or whatever and now here are the rules building atop that magical foundation' instead of trying to build off IRL science first principles.  Focusing super hard on IRL stuff will likely make things more complicated and less fun overall; deriving from real science rather than trying to make loopholes to kinda work within its bounds would likely be more fun.
 ## Platforms
 1. Desktop
 1. Mobile
