@@ -56,6 +56,7 @@ Perhaps the star itself is called Ryddelmyst and is the source of some kinda cra
         * Visible enemies who come at you in real time in the dungeon and world map, similar to Grimrock but with a Lunar/Persona actiony evasion mechanic; not sure how well that'll work in first person, but maybe? 
     * Koudelka/Lunar/Ultima 2/Rhapsody style lite positional tactics style combat in minor battles (not necessarily random, but staple battles like the visible enemies in Lunar), with (simplified) Final Fantasy Tactics sophistication.
 Point being, the fights have tactical elements but don’t necessarily last for hours and hours or basically form 99.9% of gameplay.
+    * MegaTen Devil Survivor/Bahamut Lagoon style of unit encounters mostly so that we have detailed big beautiful spritework for leaf node combat.  Probably over-the shoulder facing huge enemies like in Phantasy Star 2-4.
 * Roguelite
     * Procedurally generated dungeons and loot EVERYWHERE
 * Adventure
