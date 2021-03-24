@@ -43,5 +43,16 @@
     * They understand the name given them was intended to be derogatory, conveying the notion of a group opposed to reaching for the stars (so to speak, but actually kinda literally) and interested only in the status quo and playing it safe, but they have decided to own it.  They do advocate for total conservatism re: the howling machines etc. development, and it is because they are afraid -- the catch is they have a good reason to be afraid that they don't understand and cannot explain.
     * One Dreamless Sleeper is convinced to abandon her sect and explore the machines by ? since they can be used for infinitely many purposes, some dangerous and some perfectly safe, and all fascinating!  Too bad they're all so distracted by the philosophical divisions that they never get 'round to investigating the ancestral nightmare plaguing her people and maybe figuring out what it might be warning...  This is intended to ultimately give the message that science = good, but also look before you leap.  Especially when there might be slumbering space monster wizards all around.     
 # Magic System
+## Mystichanics
+### Source
+* The Ryddelmyst Ovastar radiates a sort of protomatter and primal energy, also called Ryddelmyst, which denizens of the star system can harness as a local force of nature.  Basic idea is unformed matter and/or energy that can be bent to any purpose.
+** What does protomatter mean in this context?  
+** What is primal energy?
+### System
+* TODO
+### Practitioners
+* Geomancers: mysteks who work mystichanics through their connection with the planets -- they feel potential flowing through different terrain and coax it out into forms that suit their purposes.
+* Wizards: mysteks who are able to memorize and reproduce mystichanical effects they have experienced/observed in the field or studied in texts; their title comes from their habit of keeping huge libraries of arcane lore detailing the mystichanics or everything they've seen, from fellow mysteks to wild creatures with natural mystichanical talent that inspired new ability records.  They are unique amongst mysteks in that they treat mystichanics as (kinda) a science, and can invent new techniques based on their understanding of theory.
+* Starborn: elite among mysteks, these people are able to learn numerous mystichanical effects that seem to come to them inherently; in addition to requiring little or no formal training, these mysteks can also work mystichanics unique to themselves and cannot be cut off from Ryddelmyst. Other mysteks require exposure to Ryddelmyst's light daily to work their abilities, but these seem to have a tiny spark of her burning within their souls that allows them to work mystichanics as long as their body has enough energy. The downside is that their mystichanics takes a much more direct and immediate toll on their body, quickly exhausting and possibly killing them.   
 # Ancient Tech
 * Instead of microelectronics, the howling machines incorporate some semblance of magitek with an outré flavor.  The Ryddelmyst guys have learned to use and power it, but don't fully understand it and can't replicate it. 
