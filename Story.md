@@ -46,8 +46,8 @@
 ## Mystichanics
 ### Source
 * The Ryddelmyst Ovastar radiates a sort of protomatter and primal energy, also called Ryddelmyst, which denizens of the star system can harness as a local force of nature.  Basic idea is unformed matter and/or energy that can be bent to any purpose.
-** What does protomatter mean in this context?  
-** What is primal energy?
+    * What does protomatter mean in this context?  
+    * What is primal energy?
 ### System
 * TODO
 ### Practitioners
