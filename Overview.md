@@ -62,6 +62,8 @@ Point being, the fights have tactical elements but don’t necessarily last for 
 * Adventure
     * Point and click adventure game, like Scriptwelder stuff
     * Maybe physics based puzzles?  2D would make a lot of things easier, but would tie hands on this score, a bit.  Maybe.
+* Action RPG/FPS Map Geometry
+    * While not a genre and kinda contrary to everything above, I want to make sure stage maps are key somehow -- at least through interactable terrain similar to Saiyuki and terrain based bonuses and abilities like in Final Fantasy Tactics, but ideally also working dungeon and/or world maps into the intriguing mix with real time platformingish elements?  Could pretty easily make the Lunar/Persona inspired enemy encounter dodging etc. play off the map geom.
 ## Story Genres
 * Cutethulhu cosmic horror
 * Mystery
