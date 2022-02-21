@@ -1,0 +1,23 @@
+# Setting
+* Meigantu, Birdfolk treetop aerie city of Zhasi
+* Serpentfolk-sovereign Datamine Akassil
+    * Akassil is host to many unique artifacts that blend plant, rock, and metal seamlessly.  The Serpentfolk worship a spirit called Yvyteph, their goddess of desire, whose tendrils they believe run through all such artifacts and many similar Mystichanical plants.  Deep within this Datamine they've discovered the avatar of Yvyteph, a Ryddelroot sapling who calls herself Qyvnily, and they've insisted upon secrecy and full autonomy within Akassil to guard the secret treasure of their goddess' young incarnation. 
+    * The entrance to Akassil is beneath one of the mighty _ tree's roots; the Birdfolk often tunnel into these trees and down between their roots to reach subterranean levels of Meigantu as the surface is swarming with megafauna predators.  This means that while the Serpentfolk have sovereignty (granted in an uneasy truce by the Birdfolk before Akassil had significant Ryddelmyst readings) in Akassil, they are surrounded by Birdfolk.  The armistice between the two peoples has always been shaky at best, and neither side wants to push the political tension to its breaking point by acting rashly or flatly refusing communication.  This standoff led to the investigative team coming from a third party species and location, the humans of nearby Selia University.
+* Maze arena pocket dimension Megyle
+    * Megyle was designed by Qyvnily to be a trial for her mother's Serpentfolk priestesses; it tests their cunning, guile, and courage against two of her mightiest guardians, the Reaper Treant and the Webmaster.  The only way to defeat them is to pit their strengths against each other. 
+
+# Events
+* Birdfolk notice that Ryddelmyst readings out of Akassil have skyrocketed.  They demand to investigate and are denied entry by the Serpentfolk guardians.
+* The Birdfolk send a formal complaint to the Serpentfolk leaders in Skeinfyr Fen, claiming they are concerned for their citizens' safety with such a powerfully radioactive signal beneath their talons.
+* The Serpentfolk leaders agree to allow an investigation, but only by a third party species from a neutral power.  They and the Birdfolk council agree upon four human scholars from Selia University.
+* The four humans consist of one man and three women:
+    1. Rollyn: male, 42 years old, professor of Ryddelmyst artifice.  Married to Lyza.
+    1. Lyza: female, 40 years old, professor of paleolinguistics.  Married to Rollyn.
+    1. Athryn: female, 30 years old, professor of exobiology.  Unusually close friends with her student Maya, though unaware of Maya's feelings for her.  
+    1. Maya: female, 23 years old, graduate student of exobiology and Athryn's assistant.  Secretly in love with Athryn, but afraid to challenge the boundaries of academic propriety.
+    * The Serpentfolk never intended to allow the investigators to leave alive.  They plot to sew discord between the humans and make it appear that they have murdered each other.
+    * They begin by enticing Rollyn and Athryn to have an affair, and arrange for Lyza to catch them in the act.  
+    * Next, they murder Rollyn and cast suspicion upon both of his lovers, imprisoning both Athryn and Lyza.  This also isolates Maya.
+    * The Serpentfolk murder Lyza and Athryn, and plan to kill Maya as well; they will make Maya's death look like a suicide, sealing the love parallelogram and using their lady's gift of Desire to protect her daughter Qyvnily.
+    * Maya is ready for them and makes her bid for freedom.  She cannot escape up the heavily guarded exit tunnel, so she flees deeper toward the Ryddelroot sapling, hoping to find another way out.  There is none, and as the Serpentfolk guards close in she reaches out to the sapling in desperation -- and is transported to Megyle with her memories and identity scrubbed away.
+    * Maya must piece together her memory from fragments she finds within Megyle that take the form of diary entries.  She also learns of Qyvnily and Yvyteph and the lore of their guardians with whom she must do battle.  This lore suggests the method she might employ to defeat her opponents in a manner that would best please her watching mistresses, and only by pleasing them can she hope to return to her previous life.  Or, perhaps, to something greater than her previous life.  If she defeats them but fails to please the goddesses, her fate is undefined.  
