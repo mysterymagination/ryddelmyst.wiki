@@ -27,9 +27,9 @@
 ## Lose:
 1. Death from anything, opponents or falling to kill plane
 ## Win (in descending order of desirability and canon):
-    1. Craving Queen Ending: in this ending Yvyteph and Qyvnily embrace Maya, giving her the choice to return to her previous life as she knew it or becoming an angel of Desire to serve under the goddesses; the latter choice is canon.
-        * Player lures Treant into lava using the Wooden Egg as bait
-        * Player distracts the Webmaster under the arena with a webbed morsel long enough to drop the ceiling and smoosh her.
-    1. Practical Pawn Ending: Yvyteph and Qyvnily are bored by Maya's straightforwardness, although thankful for her suggestion of Molly as Incarnate Daughter.  They 'free' her into a sandbox world meant to mirror her own, but this world is under their control so they can continue to exploit Maya's insight without her knowledge.  Strange behavior and an undefined passionate longing she's never felt before hint to her that she has not escaped the goddesses' grasp.
-        * Player knocks Treant into lava using Starsplinter Dagger or it otherwise falls in while not drawn to the Wooden Egg
-        * Player crushes Webmaster while she is not feeding
+1. Craving Queen Ending: in this ending Yvyteph and Qyvnily embrace Maya, giving her the choice to return to her previous life as she knew it or becoming an angel of Desire to serve under the goddesses; the latter choice is canon.
+    * Player lures Treant into lava using the Wooden Egg as bait
+    * Player distracts the Webmaster under the arena with a webbed morsel long enough to drop the ceiling and smoosh her.
+1. Practical Pawn Ending: Yvyteph and Qyvnily are bored by Maya's straightforwardness, although thankful for her suggestion of Molly as Incarnate Daughter.  They 'free' her into a sandbox world meant to mirror her own, but this world is under their control so they can continue to exploit Maya's insight without her knowledge.  Strange behavior and an undefined passionate longing she's never felt before hint to her that she has not escaped the goddesses' grasp.
+    * Player knocks Treant into lava using Starsplinter Dagger or it otherwise falls in while not drawn to the Wooden Egg
+    * Player crushes Webmaster while she is not feeding
