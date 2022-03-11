@@ -35,5 +35,5 @@
     * Player crushes Webmaster while she is not feeding
 
 # TODOs
-1. Why does Qyvnily need a humanoid form to incubate her in the material world?  She's already a sapling there.
+1. Why does Qyvnily need a humanoid form to incubate her in the material world?  She's already a sapling there.  What's the purpose of the Qyvnniline Incarnate Daughter?
 1. Why do the godesses take Maya's recommendation? She's just a rando who stumbled into a pocket dimension they preside over.  Perhaps they created Megyle specifically to get inspiration about a vessel from whoever has the courage and/or need to touch the sapling first?  Still doesn't seem like a great plan.
