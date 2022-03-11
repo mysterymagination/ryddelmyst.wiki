@@ -33,3 +33,7 @@
 1. Practical Pawn Ending: Yvyteph and Qyvnily are bored by Maya's straightforwardness, although thankful for her suggestion of Molly as Incarnate Daughter.  They 'free' her into a sandbox world meant to mirror her own, but this world is under their control so they can continue to exploit Maya's insight without her knowledge.  Strange behavior and an undefined passionate longing she's never felt before hint to her that she has not escaped the goddesses' grasp.
     * Player knocks Treant into lava using Starsplinter Dagger or it otherwise falls in while not drawn to the Wooden Egg
     * Player crushes Webmaster while she is not feeding
+
+# TODOs
+1. Why does Qyvnily need a humanoid form to incubate her in the material world?  She's already a sapling there.
+1. Why do the godesses take Maya's recommendation? She's just a rando who stumbled into a pocket dimension they preside over.  Perhaps they created Megyle specifically to get inspiration about a vessel from whoever has the courage and/or need to touch the sapling first?  Still doesn't seem like a great plan.
