@@ -27,7 +27,7 @@
 ## Lose:
 1. Death from anything, opponents or falling to kill plane
 ## Win (in descending order of desirability and canon):
-1. Amorous Angel Ending: in this ending Maya demonstrates via Undercarriage convos that she understands what the goddesses want her to do re: Craving Queen, BUT she will not play their game any more. She will not sacrifice the life of an innocent, even to save her own. This is the only good good end where Maya is given the same choice as above, and in either case leads Qyvnily and Yvyteph both towards a more compassionate frame of reference. This will have a massive impact on the character of Qyvnily and Yvyteph in Ryddelmyst, especially if Maya chooses to continue actively guiding them as an angel of Desire.
+1. Amorous Angel Ending: in this ending Maya demonstrates via Undercarriage convos that she understands what the goddesses want her to do re: Craving Queen, BUT she will not play their game any more. She will not sacrifice the life of an innocent, even to save her own. This is the only good good end where Maya is given a choice of fates, and in either case leads Qyvnily and Yvyteph both towards a more compassionate frame of reference. This will have a massive impact on the character of Qyvnily and Yvyteph in Ryddelmyst, especially if Maya chooses to continue actively guiding them as an angel of Desire.
 1. Craving Queen Ending: in this ending Yvyteph and Qyvnily embrace Maya, giving her the choice to return to her previous life as she knew it or becoming an angel of Desire to serve under the goddesses; the latter choice is canon.
     * Player lures Treant into lava using the Wooden Egg as bait
     * Player distracts the Webmaster under the arena with a webbed morsel long enough to drop the ceiling and smoosh her.
