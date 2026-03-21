@@ -38,3 +38,30 @@
 # TODOs
 1. Why does Qyvnily need a humanoid form to incubate her in the material world?  She's already a sapling there.  What's the purpose of the Qyvnniline Incarnate Daughter?
 1. Why do the godesses take Maya's recommendation? She's just a rando who stumbled into a pocket dimension they preside over.  Perhaps they created Megyle specifically to get inspiration about a vessel from whoever has the courage and/or need to touch the sapling first?  Still doesn't seem like a great plan.
+1. The Arts! I used MidJourney AI to make mockup/placeholders for these, and I want to get some real art in for 'em.
+   1. Ending backsplashes
+      1. amorous_angel_homeward
+      1. amorous_angel_heavenward
+      1. craving_queen_homeward
+      1. craving_queen_heavenward
+   1. All goddess avatar spritework billboards
+      1. Qyvnily_WildFlower
+      1. Qyvnily_GloryForm
+      1. Qyvnily_GloryFormRage
+      1. Qyvnily_WildForm
+      1. Yvytep_FontOfFertility
+      1. Yvytep_FontOfFertility_Undercarriage
+      1. Yvytep_GloryForm
+      1. Yvytep_WildForm
+      1. Yvytep_WildFormSharp
+   1. All goddess avatars' corresponding dialogue portraits
+      1. Qyvnily_WildFlower_Portrait
+      1. Qyvnily_GloryForm_Portrait
+      1. Qyvnily_GloryFormRage_Portrait
+      1. Qyvnily_WildForm_Portrait
+      1. Yvytep_FontOfFertility_Portrait
+      1. Yvytep_FontOfFertility_Undercarriage_Portrait
+      1. Yvytep_GloryForm_Portrait
+      1. Yvytep_WildForm_Portrait
+      1. Yvytep_WildFormSharp_Portrait
+   1. (nice to have, but not as important as replacing the AI) Maya's dialogue portraits; these are hacked together from two credited OpenGameArt.org assets, but it was done shoddily by me. Of course, so was her model and her animations, but those are canon crap (the goddesses in-universe don't know how humans or mortal physics work, so the body they gave Maya is all weird). The portraits would ideally be at least touched up from what I have currently, and ideally modded to match her style in the ending backsplashes. Assuming we do this one and get great portrait art for her, maybe experiment with UV mapping the different portraits as textures to her model's face? Never done that; the flayed skin textures thing always creeped me out.
