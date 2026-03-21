@@ -53,7 +53,6 @@
       1. Yvytep_FontOfFertility_Undercarriage
       1. Yvytep_GloryForm
       1. Yvytep_WildForm
-      1. Yvytep_WildFormSharp
    1. All goddess avatars' corresponding dialogue portraits
       1. Qyvnily_WildFlower_Portrait
       1. Qyvnily_GloryForm_Portrait
@@ -63,5 +62,4 @@
       1. Yvytep_FontOfFertility_Undercarriage_Portrait
       1. Yvytep_GloryForm_Portrait
       1. Yvytep_WildForm_Portrait
-      1. Yvytep_WildFormSharp_Portrait
    1. (nice to have, but not as important as replacing the AI) Maya's dialogue portraits; these are hacked together from two credited OpenGameArt.org assets, but it was done shoddily by me. Of course, so was her model and her animations, but those are canon crap (the goddesses in-universe don't know how humans or mortal physics work, so the body they gave Maya is all weird). The portraits would ideally be at least touched up from what I have currently, and ideally modded to match her style in the ending backsplashes. Assuming we do this one and get great portrait art for her, maybe experiment with UV mapping the different portraits as textures to her model's face? Never done that; the flayed skin textures thing always creeped me out.
