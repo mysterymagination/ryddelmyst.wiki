@@ -26,15 +26,15 @@
 # End Game Conditions
 ## Lose:
 1. Death from anything, opponents or falling to kill plane
+   - NOTE: if Maya dies in the lava and the Treant follows her and also dies (even if it takes a bit after the gameover screen), the goddesses show up to congratulate her (corpse) and a silly 'victory' credits roll commences.
 ## Win (in descending order of desirability and canon):
-1. Amorous Angel Ending: in this ending Maya demonstrates via Undercarriage convos that she understands what the goddesses want her to do re: Craving Queen, BUT she will not play their game any more. She will not sacrifice the life of an innocent, even to save her own. This is the only good good end where Maya is given a choice of fates, and in either case leads Qyvnily and Yvytep both towards a more compassionate frame of reference. This will have a massive impact on the character of Qyvnily and Yvytep in Ryddelmyst, especially if Maya chooses to continue actively guiding them as an angel of Desire.
-1. Craving Queen Ending: in this ending Yvytep and Qyvnily embrace Maya, giving her the choice to return to her previous life as she knew it or becoming an angel of Desire to serve under the goddesses; the latter choice is canon.
+1. Amorous Angel Ending: in this ending Maya demonstrates via Undercarriage convos that she understands what the goddesses want her to do re: Craving Queen, BUT she will not play their game any more. She will not sacrifice the life of an innocent, even to save her own. This is the only good good end where Maya is given a choice of fates, and in either case leads Qyvnily and Yvytep both towards a more compassionate frame of reference. This will have a massive impact on the character of Qyvnily and Yvytep in Ryddelmyst, especially if Maya chooses to continue actively guiding them as an angel of Desire. If Maya says she wants to go home, it is ending amorous_angel_homeward and if she joins the goddesses to serve and guide them, it is amorous_angel_heavenward.
+1. Craving Queen Endings: in this ending Yvytep and Qyvnily embrace Maya, giving her the choice to a) return to Meigantu and lead the Suthiphin in an uprising throughout the star system in the cause of raw passion as high priestess of Yvytep or b) become an angel of Desire to serve the cause of raw passion directly under the goddesses. The former is craving_queen_homeward and the latter is craving_queen_heavenward.
     * Player lures Treant into lava using the Wooden Egg as bait
     * Player distracts the Webmaster under the arena with a webbed morsel long enough to drop the ceiling and smoosh her.
 1. Practical Pawn Ending: Yvytep and Qyvnily are bored by Maya's straightforwardness, although thankful for her suggestion of Molly as Incarnate Daughter.  They 'free' her into a sandbox world meant to mirror her own, but this world is under their control so they can continue to exploit Maya's insight without her knowledge.  Strange behavior and an undefined passionate longing she's never felt before hint to her that she has not escaped the goddesses' grasp.
     * Player knocks Treant into lava using Starsplinter Dagger or it otherwise falls in while not drawn to the Wooden Egg
     * Player crushes Webmaster while she is not feeding
-
 # TODOs
 1. Why does Qyvnily need a humanoid form to incubate her in the material world?  She's already a sapling there.  What's the purpose of the Qyvnniline Incarnate Daughter?
 1. Why do the godesses take Maya's recommendation? She's just a rando who stumbled into a pocket dimension they preside over.  Perhaps they created Megyle specifically to get inspiration about a vessel from whoever has the courage and/or need to touch the sapling first?  Still doesn't seem like a great plan.
