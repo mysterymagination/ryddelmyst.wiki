@@ -41,9 +41,9 @@
 1. The Arts! I used MidJourney AI to make mockup/placeholders for these, and I want to get some real art in for 'em.
    1. Ending backsplashes
       1. amorous_angel_homeward
-      1. amorous_angel_heavenward
+      1. amorous_angel_ascension
       1. craving_queen_homeward
-      1. craving_queen_heavenward
+      1. craving_queen_ascension
    1. All goddess avatar spritework billboards
       1. Qyvnily_WildFlower
       1. Qyvnily_GloryForm
