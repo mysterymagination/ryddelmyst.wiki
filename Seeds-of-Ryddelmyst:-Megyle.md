@@ -45,7 +45,7 @@
       1. craving_queen_homeward
       1. craving_queen_ascension
       1. practical_pawn
-   1. All goddess avatar spritework billboards
+   1. All goddess avatar pixel art
       1. Qyvnily_WildFlower
       1. Qyvnily_GloryForm
       1. Qyvnily_GloryFormRage
@@ -54,7 +54,7 @@
       1. Yvytep_FontOfFertility_Undercarriage
       1. Yvytep_GloryForm
       1. Yvytep_WildForm
-   1. All goddess avatars' corresponding dialogue portraits
+   1. All goddess avatars' corresponding hi-res dialogue portraits
       1. Qyvnily_WildFlower_Portrait
       1. Qyvnily_GloryForm_Portrait
       1. Qyvnily_GloryFormRage_Portrait
