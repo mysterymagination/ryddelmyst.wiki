@@ -44,6 +44,7 @@
       1. amorous_angel_ascension
       1. craving_queen_homeward
       1. craving_queen_ascension
+      1. practical_pawn
    1. All goddess avatar spritework billboards
       1. Qyvnily_WildFlower
       1. Qyvnily_GloryForm
